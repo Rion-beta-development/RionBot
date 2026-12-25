@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Rion Bot</string>
+    <string name="accessibility_service_label">Rion Bot Touch Control</string>
+    <string name="accessibility_service_summary">Lets Rion Bot read the screen and execute touch gestures when you ask.</string>
+    <string name="accessibility_service_description">Rion Bot uses Android Accessibility only when triggered by your commands to inspect visible UI elements, tap buttons, swipe/scroll, type text, and run system navigation actions on your device. No screen data leaves your phone unless sent to the model provider you explicitly select.</string>
+    <string name="nav_agent">Agent</string>
+    <string name="nav_actions">Actions</string>
+    <string name="nav_providers">Providers</string>
+    <string name="nav_settings">Settings</string>
+    <string name="firebase_notice_title">Built-in Gemini requires Firebase</string>
+    <string name="firebase_notice_body">Sample responses are active because Firebase setup was declined. Add a custom OpenAI-compatible provider (Ollama, LM Studio, OpenRouter, Groq, etc.) in Providers for live AI.</string>
+    <string name="cd_rion_logo">Rion Bot emblem</string>
+    <string name="cd_send_command">Send command</string>
+    <string name="cd_stop_agent">Stop agent</string>
+    <string name="cd_toggle_screen_context">Toggle live screen context attachment</string>
+    <string name="cd_new_chat">Start new conversation</string>
+    <string name="cd_add_provider">Add custom model provider</string>
+    <string name="cd_edit_provider">Edit provider</string>
+    <string name="cd_delete_provider">Delete provider</string>
+    <string name="cd_test_provider">Test provider connection</string>
+</resources>

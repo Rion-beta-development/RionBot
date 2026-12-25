@@ -1,0 +1,6 @@
+{
+  "name": "Rion Bot",
+  "description": "Fast, lightweight local AI agent for Android with on-device touch and action execution, built-in Gemini, and custom Hermes-style model providers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
